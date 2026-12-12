@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "card-sort-lab"
+version = "0.1.0"
+description = "Analyze open and closed card sorts with a transparent, scriptable, dependency-free tool."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+authors = [{ name = "Kevin Vasilescu" }]
+keywords = ["card sorting", "ux research", "information architecture", "hierarchical clustering"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+cardsort = "card_sort_lab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/kevin-vasilescu/card-sort-lab"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

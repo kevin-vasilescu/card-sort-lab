@@ -1,0 +1,17 @@
+participant,category,card
+P1,Fruit,apple
+P1,Fruit,banana
+P1,Veg,carrot
+P1,Veg,daikon
+P2, fruit ,apple
+P2, fruit ,banana
+P2,Vegetables,carrot
+P2,Vegetables,daikon
+P3,fruit,apple
+P3,fruit,banana
+P3,fruit,carrot
+P3,other,daikon
+P4,misc,apple
+P4,veg,banana
+P4,veg,carrot
+P4,veg,daikon
